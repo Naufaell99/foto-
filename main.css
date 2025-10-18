@@ -217,6 +217,38 @@ p {
     
 }
 
+#backBtn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  color: white;
+  font-size: 16px;
+  padding: 10px 18px;
+  border-radius: 30px;
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  z-index: 9999;
+  transition: all 0.3s ease;
+  font-family: 'Dancing Script', cursive;
+}
+
+#backBtn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.08);
+}
+
+@media (max-width: 600px) {
+  #backBtn {
+    font-size: 14px;
+    padding: 8px 14px;
+    bottom: 15px;
+    left: 15px;
+  }
+}
+
+
 @media screen and (max-width: 658px)    {
   p {
     font-weight: 600;

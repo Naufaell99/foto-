@@ -121,6 +121,29 @@ document.onmousewheel = function(e) {
 
 
 
+  function goBackHome() {
+    // Efek fade-out audio biar halus
+    const audio = document.getElementById("myAudio");
+    if (audio && !audio.paused) {
+      let volume = audio.volume;
+      const fade = setInterval(() => {
+        if (volume > 0.05) {
+          volume -= 0.05;
+          audio.volume = volume;
+        } else {
+          clearInterval(fade);
+          audio.pause();
+          audio.currentTime = 0;
+          window.location.href = "index.html"; // arahkan ke halaman awal
+        }
+      }, 100);
+    } else {
+      window.location.href = "index.html";
+    }
+  }
+
+
+
 
 
 
